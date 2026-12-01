@@ -454,10 +454,10 @@
     "id": "SUMMARY-SESSION:2026-11-30",
     "title": "Daily summary - Mon 30 Nov session",
     "message": "TEST MODE (no real money yet) || PRACTICE: no trades | balance SAR 827.4 | holding: AMD @ $413.27",
-    "status": "pending",
-    "attempts": 0,
+    "status": "sending",
+    "attempts": 1,
     "created_utc": "2026-12-01T10:13:35Z",
-    "claimed_utc": null,
+    "claimed_utc": "2026-12-01T10:13:37Z",
     "sent_utc": null,
     "last_error": null
   }
