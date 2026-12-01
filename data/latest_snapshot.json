@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-01T15:45:11Z",
+  "generated_at_utc": "2026-12-01T16:45:10Z",
   "prices_live": true,
   "tickers": [
     {
       "ticker": "AAPL",
       "strategy": "rsi_revert",
-      "price": 351.25,
-      "rsi": 21.93,
+      "price": 350.75,
+      "rsi": 20.39,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -16,8 +16,8 @@
     {
       "ticker": "MSFT",
       "strategy": "rsi_revert",
-      "price": 478.72,
-      "rsi": 8.93,
+      "price": 474.54,
+      "rsi": 6.83,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -27,8 +27,8 @@
     {
       "ticker": "NVDA",
       "strategy": "rsi_revert",
-      "price": 158.9,
-      "rsi": 83.57,
+      "price": 157.675,
+      "rsi": 81.43,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -38,8 +38,8 @@
     {
       "ticker": "TSLA",
       "strategy": "rsi_revert",
-      "price": 418.816,
-      "rsi": 94.05,
+      "price": 422.935,
+      "rsi": 95.1,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -49,8 +49,8 @@
     {
       "ticker": "AMZN",
       "strategy": "rsi_revert",
-      "price": 257.685,
-      "rsi": 66.96,
+      "price": 255.79,
+      "rsi": 53.49,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -60,8 +60,8 @@
     {
       "ticker": "GOOGL",
       "strategy": "rsi_revert",
-      "price": 297.575,
-      "rsi": 92.18,
+      "price": 298.6076,
+      "rsi": 92.7,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -71,8 +71,8 @@
     {
       "ticker": "META",
       "strategy": "rsi_revert",
-      "price": 649.19,
-      "rsi": 95.52,
+      "price": 649.255,
+      "rsi": 95.53,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -82,8 +82,8 @@
     {
       "ticker": "AMD",
       "strategy": "rsi_revert",
-      "price": 454.18,
-      "rsi": 87.51,
+      "price": 459.885,
+      "rsi": 89.12,
       "ema9": null,
       "ema21": null,
       "trend": "LONG",
