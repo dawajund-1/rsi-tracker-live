@@ -465,10 +465,10 @@
     "id": "SUMMARY-SESSION:2026-12-01",
     "title": "Daily summary - Tue 1 Dec session",
     "message": "TEST MODE (no real money yet) || PRACTICE: sold AMD @ $463.7 (P/L $26.92), bought AAPL @ $351.19 | balance SAR 918.27 | holding: AAPL @ $351.19",
-    "status": "pending",
-    "attempts": 0,
+    "status": "sending",
+    "attempts": 1,
     "created_utc": "2026-12-02T17:02:04Z",
-    "claimed_utc": null,
+    "claimed_utc": "2026-12-02T17:02:06Z",
     "sent_utc": null,
     "last_error": null
   }
