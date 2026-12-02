@@ -1,34 +1,34 @@
 {
-  "generated_at_utc": "2026-12-02T20:28:25Z",
-  "prices_live": true,
+  "generated_at_utc": "2026-12-02T21:15:17Z",
+  "prices_live": false,
   "tickers": [
     {
       "ticker": "AAPL",
       "strategy": "rsi_revert",
-      "price": 351.55,
-      "rsi": 29.37,
+      "price": 350.95,
+      "rsi": 20.28,
       "ema9": null,
       "ema21": null,
       "trend": "LONG",
-      "signal": "BUY ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
       "ticker": "MSFT",
       "strategy": "rsi_revert",
-      "price": 477.96,
-      "rsi": 28.41,
+      "price": 476.54,
+      "rsi": 17.73,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "BUY ZONE",
+      "signal": "BUY",
       "early_warning": "NONE"
     },
     {
       "ticker": "NVDA",
       "strategy": "rsi_revert",
-      "price": 152.595,
-      "rsi": 40.29,
+      "price": 151.72,
+      "rsi": 36.45,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -38,30 +38,30 @@
     {
       "ticker": "TSLA",
       "strategy": "rsi_revert",
-      "price": 427.025,
-      "rsi": 96.18,
+      "price": 424.59,
+      "rsi": 95.44,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
       "ticker": "AMZN",
       "strategy": "rsi_revert",
-      "price": 261.8084,
-      "rsi": 75.98,
+      "price": 262.47,
+      "rsi": 85.81,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
       "ticker": "GOOGL",
       "strategy": "rsi_revert",
-      "price": 292.06,
-      "rsi": 48.38,
+      "price": 291.63,
+      "rsi": 47.15,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -71,23 +71,23 @@
     {
       "ticker": "META",
       "strategy": "rsi_revert",
-      "price": 645.915,
-      "rsi": 82.48,
+      "price": 646.3,
+      "rsi": 84.62,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
       "ticker": "AMD",
       "strategy": "rsi_revert",
-      "price": 465.5,
-      "rsi": 90.69,
+      "price": 457.75,
+      "rsi": 72.11,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     }
   ],
@@ -129,16 +129,12 @@
     "pl_provisional": false,
     "provisional_reason": "",
     "bar_guard": {
-      "bar_id": "2026-12-01",
+      "bar_id": "2026-12-02",
       "decided": true,
-      "exit_done": true,
-      "entry_done": true,
-      "closed": [
-        "AMD"
-      ],
-      "opened": [
-        "AAPL"
-      ]
+      "exit_done": false,
+      "entry_done": false,
+      "closed": [],
+      "opened": []
     },
     "outbox_pending": 0,
     "outbox_needs_review": 0
