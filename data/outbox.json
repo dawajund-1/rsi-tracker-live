@@ -471,5 +471,16 @@
     "claimed_utc": "2026-12-02T17:02:06Z",
     "sent_utc": "2026-12-02T17:02:07Z",
     "last_error": null
+  },
+  {
+    "id": "SUMMARY-SESSION:2026-12-02",
+    "title": "Daily summary - Wed 2 Dec session",
+    "message": "TEST MODE (no real money yet) || PRACTICE: no trades | balance SAR 918.27 | holding: AAPL @ $351.19",
+    "status": "pending",
+    "attempts": 0,
+    "created_utc": "2026-12-02T21:15:47Z",
+    "claimed_utc": null,
+    "sent_utc": null,
+    "last_error": null
   }
 ]
