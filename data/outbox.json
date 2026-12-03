@@ -487,11 +487,11 @@
     "id": "SUMMARY-SESSION:2026-12-03",
     "title": "Daily summary - Thu 3 Dec session",
     "message": "TEST MODE (no real money yet) || PRACTICE: no trades | balance SAR 918.27 | holding: AAPL @ $351.19",
-    "status": "sending",
+    "status": "sent",
     "attempts": 1,
     "created_utc": "2026-12-03T21:12:17Z",
     "claimed_utc": "2026-12-03T21:12:19Z",
-    "sent_utc": null,
+    "sent_utc": "2026-12-03T21:12:21Z",
     "last_error": null
   }
 ]
