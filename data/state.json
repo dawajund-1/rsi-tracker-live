@@ -1,8 +1,8 @@
 {
   "ticker_state": {
-    "AAPL": "LONG",
+    "AAPL": "FLAT",
     "MSFT": "FLAT",
-    "NVDA": "FLAT",
+    "NVDA": "LONG",
     "TSLA": "FLAT",
     "AMZN": "FLAT",
     "GOOGL": "FLAT",
@@ -10,15 +10,15 @@
     "AMD": "FLAT"
   },
   "open_position": {
-    "ticker": "AAPL",
-    "entry_price": 351.19,
-    "entry_time": "2026-12-02T16:58:26Z",
-    "shares": 0.697262
+    "ticker": "NVDA",
+    "entry_price": 129.86,
+    "entry_time": "2026-12-09T06:01:45Z",
+    "shares": 1.899477
   },
   "portfolio": {
-    "balance_usd": 244.8713,
-    "realized_pl_usd": -18.0061,
-    "purified_total_usd": 3.7893
+    "balance_usd": 246.6661,
+    "realized_pl_usd": -16.0119,
+    "purified_total_usd": 3.9887
   },
   "warning_state": {
     "AAPL": "NONE",
@@ -31,11 +31,15 @@
     "AMD": "NONE"
   },
   "bar_guard": {
-    "bar_id": "2026-12-07",
+    "bar_id": "2026-12-08",
     "decided": true,
-    "exit_done": false,
-    "entry_done": false,
-    "closed": [],
-    "opened": []
+    "exit_done": true,
+    "entry_done": true,
+    "closed": [
+      "AAPL"
+    ],
+    "opened": [
+      "NVDA"
+    ]
   }
 }
