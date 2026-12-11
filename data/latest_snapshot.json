@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-11T17:45:12Z",
+  "generated_at_utc": "2026-12-11T18:45:13Z",
   "prices_live": true,
   "tickers": [
     {
       "ticker": "AAPL",
       "strategy": "rsi_revert",
-      "price": 341.24,
-      "rsi": 11.52,
+      "price": 341.52,
+      "rsi": 13.0,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -16,8 +16,8 @@
     {
       "ticker": "MSFT",
       "strategy": "rsi_revert",
-      "price": 442.16,
-      "rsi": 19.95,
+      "price": 442.165,
+      "rsi": 19.97,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -27,8 +27,8 @@
     {
       "ticker": "NVDA",
       "strategy": "rsi_revert",
-      "price": 126.865,
-      "rsi": 30.58,
+      "price": 128.2718,
+      "rsi": 42.57,
       "ema9": null,
       "ema21": null,
       "trend": "LONG",
@@ -38,8 +38,8 @@
     {
       "ticker": "TSLA",
       "strategy": "rsi_revert",
-      "price": 345.7931,
-      "rsi": 0.95,
+      "price": 350.3,
+      "rsi": 23.94,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -49,8 +49,8 @@
     {
       "ticker": "AMZN",
       "strategy": "rsi_revert",
-      "price": 253.49,
-      "rsi": 48.31,
+      "price": 253.27,
+      "rsi": 46.96,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -60,8 +60,8 @@
     {
       "ticker": "GOOGL",
       "strategy": "rsi_revert",
-      "price": 268.34,
-      "rsi": 2.05,
+      "price": 268.165,
+      "rsi": 2.01,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -71,8 +71,8 @@
     {
       "ticker": "META",
       "strategy": "rsi_revert",
-      "price": 683.71,
-      "rsi": 91.09,
+      "price": 687.06,
+      "rsi": 91.77,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -82,8 +82,8 @@
     {
       "ticker": "AMD",
       "strategy": "rsi_revert",
-      "price": 422.5114,
-      "rsi": 51.71,
+      "price": 421.96,
+      "rsi": 51.02,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
