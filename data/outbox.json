@@ -542,11 +542,11 @@
     "id": "SUMMARY-SESSION:2026-12-10",
     "title": "Daily summary - Thu 10 Dec session",
     "message": "TEST MODE (no real money yet) || PRACTICE: no trades | balance SAR 925 | holding: NVDA @ $129.86",
-    "status": "sending",
+    "status": "sent",
     "attempts": 1,
     "created_utc": "2026-12-11T11:10:51Z",
     "claimed_utc": "2026-12-11T11:10:53Z",
-    "sent_utc": null,
+    "sent_utc": "2026-12-11T11:10:55Z",
     "last_error": null
   }
 ]
