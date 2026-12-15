@@ -559,5 +559,16 @@
     "claimed_utc": "2026-12-12T11:31:44Z",
     "sent_utc": "2026-12-12T11:31:47Z",
     "last_error": null
+  },
+  {
+    "id": "SUMMARY-SESSION:2026-12-14",
+    "title": "Daily summary - Mon 14 Dec session",
+    "message": "TEST MODE (no real money yet) || PRACTICE: no trades | balance SAR 925 | holding: NVDA @ $129.86",
+    "status": "pending",
+    "attempts": 0,
+    "created_utc": "2026-12-15T15:45:35Z",
+    "claimed_utc": null,
+    "sent_utc": null,
+    "last_error": null
   }
 ]
