@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-15T19:45:10Z",
+  "generated_at_utc": "2026-12-15T20:28:18Z",
   "prices_live": true,
   "tickers": [
     {
       "ticker": "AAPL",
       "strategy": "rsi_revert",
-      "price": 330.02,
-      "rsi": 2.5,
+      "price": 329.775,
+      "rsi": 2.43,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -16,8 +16,8 @@
     {
       "ticker": "MSFT",
       "strategy": "rsi_revert",
-      "price": 425.275,
-      "rsi": 5.33,
+      "price": 424.455,
+      "rsi": 5.02,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -27,8 +27,8 @@
     {
       "ticker": "NVDA",
       "strategy": "rsi_revert",
-      "price": 120.59,
-      "rsi": 9.97,
+      "price": 120.095,
+      "rsi": 9.3,
       "ema9": null,
       "ema21": null,
       "trend": "LONG",
@@ -38,8 +38,8 @@
     {
       "ticker": "TSLA",
       "strategy": "rsi_revert",
-      "price": 367.2,
-      "rsi": 85.34,
+      "price": 366.97,
+      "rsi": 85.09,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -49,8 +49,8 @@
     {
       "ticker": "AMZN",
       "strategy": "rsi_revert",
-      "price": 254.19,
-      "rsi": 65.46,
+      "price": 252.89,
+      "rsi": 44.63,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -60,8 +60,8 @@
     {
       "ticker": "GOOGL",
       "strategy": "rsi_revert",
-      "price": 264.58,
-      "rsi": 0.94,
+      "price": 263.58,
+      "rsi": 0.8,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -71,8 +71,8 @@
     {
       "ticker": "META",
       "strategy": "rsi_revert",
-      "price": 668.5871,
-      "rsi": 56.72,
+      "price": 663.765,
+      "rsi": 49.73,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -82,8 +82,8 @@
     {
       "ticker": "AMD",
       "strategy": "rsi_revert",
-      "price": 422.625,
-      "rsi": 63.65,
+      "price": 420.8,
+      "rsi": 61.24,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
