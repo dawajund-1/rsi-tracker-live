@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-16T15:45:15Z",
+  "generated_at_utc": "2026-12-16T16:45:10Z",
   "prices_live": true,
   "tickers": [
     {
       "ticker": "AAPL",
       "strategy": "rsi_revert",
-      "price": 324.645,
-      "rsi": 1.22,
+      "price": 324.94,
+      "rsi": 1.27,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -16,8 +16,8 @@
     {
       "ticker": "MSFT",
       "strategy": "rsi_revert",
-      "price": 419.895,
-      "rsi": 3.37,
+      "price": 423.79,
+      "rsi": 19.29,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -27,8 +27,8 @@
     {
       "ticker": "NVDA",
       "strategy": "rsi_revert",
-      "price": 119.8243,
-      "rsi": 20.08,
+      "price": 119.38,
+      "rsi": 11.75,
       "ema9": null,
       "ema21": null,
       "trend": "LONG",
@@ -38,8 +38,8 @@
     {
       "ticker": "TSLA",
       "strategy": "rsi_revert",
-      "price": 363.35,
-      "rsi": 58.17,
+      "price": 362.82,
+      "rsi": 54.98,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -49,8 +49,8 @@
     {
       "ticker": "AMZN",
       "strategy": "rsi_revert",
-      "price": 246.1,
-      "rsi": 8.54,
+      "price": 247.71,
+      "rsi": 11.02,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -60,8 +60,8 @@
     {
       "ticker": "GOOGL",
       "strategy": "rsi_revert",
-      "price": 260.265,
-      "rsi": 0.43,
+      "price": 262.85,
+      "rsi": 7.51,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -71,8 +71,8 @@
     {
       "ticker": "META",
       "strategy": "rsi_revert",
-      "price": 664.73,
-      "rsi": 59.61,
+      "price": 666.34,
+      "rsi": 62.57,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -82,8 +82,8 @@
     {
       "ticker": "AMD",
       "strategy": "rsi_revert",
-      "price": 438.74,
-      "rsi": 84.41,
+      "price": 438.91,
+      "rsi": 84.48,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
