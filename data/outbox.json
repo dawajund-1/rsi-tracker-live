@@ -597,10 +597,10 @@
     "id": "PRECLOSE:SELL:NVDA:2026-12-17",
     "title": "TEST SELL signal: NVDA",
     "message": "Sell the practice account's 1.899477 shares of NVDA before the close at 00:00 Riyadh time. Price now $138.3, bought @ $129.86: P/L about $16.03 (SAR 60.12). RSI 90.2 (sell level 70). TEST MODE - practice money only, no reply needed.",
-    "status": "pending",
-    "attempts": 0,
+    "status": "sending",
+    "attempts": 1,
     "created_utc": "2026-12-17T20:28:30Z",
-    "claimed_utc": null,
+    "claimed_utc": "2026-12-17T20:28:32Z",
     "sent_utc": null,
     "last_error": null
   }
