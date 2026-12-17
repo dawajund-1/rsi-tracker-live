@@ -608,11 +608,11 @@
     "id": "SUMMARY-SESSION:2026-12-17",
     "title": "Daily summary - Thu 17 Dec session",
     "message": "TEST MODE (no real money yet) || PRACTICE: sold NVDA @ $137.77 (P/L $15.02) | balance SAR 975.71 | holding: none",
-    "status": "sending",
+    "status": "sent",
     "attempts": 1,
     "created_utc": "2026-12-17T21:15:36Z",
     "claimed_utc": "2026-12-17T21:15:39Z",
-    "sent_utc": null,
+    "sent_utc": "2026-12-17T21:15:42Z",
     "last_error": null
   }
 ]
