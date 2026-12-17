@@ -2,23 +2,18 @@
   "ticker_state": {
     "AAPL": "FLAT",
     "MSFT": "FLAT",
-    "NVDA": "LONG",
+    "NVDA": "FLAT",
     "TSLA": "FLAT",
     "AMZN": "FLAT",
     "GOOGL": "FLAT",
     "META": "FLAT",
     "AMD": "FLAT"
   },
-  "open_position": {
-    "ticker": "NVDA",
-    "entry_price": 129.86,
-    "entry_time": "2026-12-09T06:01:45Z",
-    "shares": 1.899477
-  },
+  "open_position": null,
   "portfolio": {
-    "balance_usd": 246.6661,
-    "realized_pl_usd": -16.0119,
-    "purified_total_usd": 3.9887
+    "balance_usd": 260.1885,
+    "realized_pl_usd": -0.987,
+    "purified_total_usd": 5.4912
   },
   "warning_state": {
     "AAPL": "NONE",
@@ -31,11 +26,13 @@
     "AMD": "NONE"
   },
   "bar_guard": {
-    "bar_id": "2026-12-15",
+    "bar_id": "2026-12-17",
     "decided": true,
-    "exit_done": false,
+    "exit_done": true,
     "entry_done": false,
-    "closed": [],
+    "closed": [
+      "NVDA"
+    ],
     "opened": []
   }
 }
