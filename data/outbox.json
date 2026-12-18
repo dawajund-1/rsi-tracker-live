@@ -614,5 +614,16 @@
     "claimed_utc": "2026-12-17T21:15:39Z",
     "sent_utc": "2026-12-17T21:15:42Z",
     "last_error": null
+  },
+  {
+    "id": "SUMMARY-SESSION:2026-12-18",
+    "title": "Daily summary - Fri 18 Dec session",
+    "message": "TEST MODE (no real money yet) || PRACTICE: no trades | balance SAR 975.71 | holding: none",
+    "status": "pending",
+    "attempts": 0,
+    "created_utc": "2026-12-18T21:15:50Z",
+    "claimed_utc": null,
+    "sent_utc": null,
+    "last_error": null
   }
 ]
