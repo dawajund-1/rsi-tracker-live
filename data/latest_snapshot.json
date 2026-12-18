@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-18T19:45:31Z",
+  "generated_at_utc": "2026-12-18T20:28:18Z",
   "prices_live": true,
   "tickers": [
     {
       "ticker": "AAPL",
       "strategy": "rsi_revert",
-      "price": 337.805,
-      "rsi": 86.79,
+      "price": 337.34,
+      "rsi": 86.25,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -16,8 +16,8 @@
     {
       "ticker": "MSFT",
       "strategy": "rsi_revert",
-      "price": 451.915,
-      "rsi": 91.6,
+      "price": 452.885,
+      "rsi": 91.94,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -27,8 +27,8 @@
     {
       "ticker": "NVDA",
       "strategy": "rsi_revert",
-      "price": 139.31,
-      "rsi": 91.31,
+      "price": 140.3,
+      "rsi": 92.04,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -38,8 +38,8 @@
     {
       "ticker": "TSLA",
       "strategy": "rsi_revert",
-      "price": 388.75,
-      "rsi": 95.73,
+      "price": 389.28,
+      "rsi": 95.83,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -49,8 +49,8 @@
     {
       "ticker": "AMZN",
       "strategy": "rsi_revert",
-      "price": 266.13,
-      "rsi": 95.11,
+      "price": 265.425,
+      "rsi": 94.81,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -60,8 +60,8 @@
     {
       "ticker": "GOOGL",
       "strategy": "rsi_revert",
-      "price": 282.7299,
-      "rsi": 91.85,
+      "price": 282.935,
+      "rsi": 92.0,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -71,8 +71,8 @@
     {
       "ticker": "META",
       "strategy": "rsi_revert",
-      "price": 713.31,
-      "rsi": 93.34,
+      "price": 714.05,
+      "rsi": 93.5,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -82,8 +82,8 @@
     {
       "ticker": "AMD",
       "strategy": "rsi_revert",
-      "price": 513.67,
-      "rsi": 97.06,
+      "price": 511.5,
+      "rsi": 96.91,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
