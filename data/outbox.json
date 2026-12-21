@@ -630,11 +630,11 @@
     "id": "SUMMARY-SESSION:2026-12-21",
     "title": "Daily summary - Mon 21 Dec session",
     "message": "TEST MODE (no real money yet) || PRACTICE: no trades | balance SAR 975.71 | holding: none",
-    "status": "sending",
+    "status": "sent",
     "attempts": 1,
     "created_utc": "2026-12-21T22:21:24Z",
     "claimed_utc": "2026-12-21T22:21:26Z",
-    "sent_utc": null,
+    "sent_utc": "2026-12-21T22:21:28Z",
     "last_error": null
   }
 ]
