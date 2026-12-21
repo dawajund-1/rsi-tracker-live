@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-19T00:50:16Z",
+  "generated_at_utc": "2026-12-21T22:20:33Z",
   "prices_live": false,
   "tickers": [
     {
       "ticker": "AAPL",
       "strategy": "rsi_revert",
-      "price": 337.76,
-      "rsi": 86.74,
+      "price": 342.01,
+      "rsi": 92.33,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -16,8 +16,8 @@
     {
       "ticker": "MSFT",
       "strategy": "rsi_revert",
-      "price": 452.15,
-      "rsi": 91.68,
+      "price": 458.76,
+      "rsi": 94.68,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -27,8 +27,8 @@
     {
       "ticker": "NVDA",
       "strategy": "rsi_revert",
-      "price": 141.22,
-      "rsi": 92.61,
+      "price": 141.44,
+      "rsi": 92.86,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -38,8 +38,8 @@
     {
       "ticker": "TSLA",
       "strategy": "rsi_revert",
-      "price": 393.33,
-      "rsi": 96.49,
+      "price": 391.54,
+      "rsi": 84.72,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -49,8 +49,8 @@
     {
       "ticker": "AMZN",
       "strategy": "rsi_revert",
-      "price": 264.38,
-      "rsi": 94.28,
+      "price": 269.62,
+      "rsi": 97.17,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -60,8 +60,8 @@
     {
       "ticker": "GOOGL",
       "strategy": "rsi_revert",
-      "price": 282.49,
-      "rsi": 91.68,
+      "price": 290.16,
+      "rsi": 96.46,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -71,8 +71,8 @@
     {
       "ticker": "META",
       "strategy": "rsi_revert",
-      "price": 712.46,
-      "rsi": 93.15,
+      "price": 722.49,
+      "rsi": 95.9,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -82,8 +82,8 @@
     {
       "ticker": "AMD",
       "strategy": "rsi_revert",
-      "price": 512.84,
-      "rsi": 97.0,
+      "price": 504.94,
+      "rsi": 71.59,
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
@@ -124,7 +124,7 @@
     "pl_provisional": false,
     "provisional_reason": "",
     "bar_guard": {
-      "bar_id": "2026-12-18",
+      "bar_id": "2026-12-21",
       "decided": true,
       "exit_done": false,
       "entry_done": false,
