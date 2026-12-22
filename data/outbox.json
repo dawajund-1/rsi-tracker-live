@@ -641,11 +641,11 @@
     "id": "PRECLOSE:BUY:AMD:2026-12-22",
     "title": "TEST BUY signal: AMD",
     "message": "Buy AMD before the close at 00:00 Riyadh time. Price now $470.87. Practice money $260.19 (SAR 975.71) = about 0.5526 shares. RSI 22 (buy level 30). TEST MODE - practice money only, no reply needed.",
-    "status": "sending",
+    "status": "sent",
     "attempts": 1,
     "created_utc": "2026-12-22T20:39:10Z",
     "claimed_utc": "2026-12-22T20:39:11Z",
-    "sent_utc": null,
+    "sent_utc": "2026-12-22T20:39:13Z",
     "last_error": null
   }
 ]
