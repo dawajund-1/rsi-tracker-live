@@ -647,5 +647,16 @@
     "claimed_utc": "2026-12-22T20:39:11Z",
     "sent_utc": "2026-12-22T20:39:13Z",
     "last_error": null
+  },
+  {
+    "id": "SUMMARY-SESSION:2026-12-22",
+    "title": "Daily summary - Tue 22 Dec session",
+    "message": "TEST MODE (no real money yet) || PRACTICE: bought AMD @ $475.64 | balance SAR 975.71 | holding: AMD @ $475.64",
+    "status": "pending",
+    "attempts": 0,
+    "created_utc": "2026-12-22T21:15:53Z",
+    "claimed_utc": null,
+    "sent_utc": null,
+    "last_error": null
   }
 ]
