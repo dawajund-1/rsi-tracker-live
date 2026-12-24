@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-24T20:28:18Z",
-  "prices_live": true,
+  "generated_at_utc": "2026-12-24T21:15:19Z",
+  "prices_live": false,
   "tickers": [
     {
       "ticker": "AAPL",
@@ -10,7 +10,7 @@
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
@@ -21,7 +21,7 @@
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
@@ -32,7 +32,7 @@
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
@@ -43,7 +43,7 @@
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
@@ -54,7 +54,7 @@
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
@@ -65,7 +65,7 @@
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
@@ -76,7 +76,7 @@
       "ema9": null,
       "ema21": null,
       "trend": "FLAT",
-      "signal": "SELL ZONE",
+      "signal": "NONE",
       "early_warning": "NONE"
     },
     {
@@ -129,7 +129,7 @@
     "pl_provisional": false,
     "provisional_reason": "",
     "bar_guard": {
-      "bar_id": "2026-12-23",
+      "bar_id": "2026-12-24",
       "decided": true,
       "exit_done": false,
       "entry_done": false,
