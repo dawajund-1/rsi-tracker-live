@@ -408,6 +408,18 @@ $rs.pending = @([pscustomobject]@{ key = "BUY:X:1"; action = "BUY"; ticker = "X"
 Remove-StalePending -State $rs -NowUtc ([datetime]::Parse("2026-10-05T00:00:00Z").ToUniversalTime())
 Assert-Equal 0 @($rs.pending).Count "an alert unanswered for 3 days is dropped"
 
+Write-Host "`n=== The decision marker never goes back in time ==="
+$st = [pscustomobject]@{ bar_guard = [pscustomobject]@{ bar_id = "2026-12-23"; decided = $true; exit_done = $false; entry_done = $false; closed = @(); opened = @() } }
+$g = Get-BarGuard -State $st -BarId "2026-12-22"
+Assert-True (Test-BarDecided -Guard $g) "an OLDER bar from a lagging source decides nothing (the 23-24 Dec 2026 fake AMD trades)"
+Assert-Equal "2026-12-23" $g.bar_id "the marker stays on the newest decided day"
+Assert-True (-not (Test-CanExit -Guard $g -Ticker "AMD")) "no exit on an older bar"
+Assert-True (-not (Test-CanEnter -Guard $g -Ticker "AMD")) "no entry on an older bar"
+$g2 = Get-BarGuard -State $st -BarId "2026-12-24"
+Assert-True (-not (Test-BarDecided -Guard $g2)) "a newer bar is still decided normally"
+$g3 = Get-BarGuard -State ([pscustomobject]@{ bar_guard = $null }) -BarId "2026-12-24"
+Assert-True (-not (Test-BarDecided -Guard $g3)) "a brand-new state still works"
+
 Remove-Item $TestRoot -Recurse -Force -ErrorAction SilentlyContinue
 
 Write-Host "`n------------------------------------------"
