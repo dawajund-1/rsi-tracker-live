@@ -4,6 +4,7 @@
 
 . (Join-Path $PSScriptRoot "TrackerLib.ps1")
 . (Join-Path $PSScriptRoot "OutboxLib.ps1")
+. (Join-Path $PSScriptRoot "BarsLib.ps1")
 . (Join-Path $PSScriptRoot "RealAccountLib.ps1")
 . (Join-Path $PSScriptRoot "PreCloseLib.ps1")
 
@@ -26,7 +27,7 @@ Remove-StalePending -State $real -NowUtc (Get-Date).ToUniversalTime()
 Invoke-RealReplies -Cfg $cfg -RealState $real -Replies (Get-NtfyReplies -Topic $env:NTFY_TOPIC_US) | Out-Null
 Save-RealState $real
 
-$m = Get-LiveMarket -Cfg $cfg
+$m = Get-LiveMarket -Cfg $cfg -State $state
 if ($m.Px.Count -gt 0) { Write-LiveSnapshot -Cfg $cfg -State $state -Rsi $m.Rsi -Px $m.Px }
 
 # A refresh is cosmetic: if another run committed first, skip rather than fail.

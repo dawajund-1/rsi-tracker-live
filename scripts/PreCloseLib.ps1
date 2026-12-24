@@ -93,12 +93,16 @@ function Get-RealAlertText {
 function Get-LiveMarket {
     # Live price and RSI per watchlist ticker, INCLUDING today's still-forming
     # bar. For display and the pre-close preview only - never for trading.
-    param($Cfg)
+    # A stock with incomplete prices is left out: its RSI would be wrong.
+    param($Cfg, $State, [int]$Attempts = 1)
     $live = $Cfg.live
     $rsi = @{}; $px = @{}; $barId = @{}
+    $watch = Get-WatchlistBars -Tickers @($Cfg.watchlist) -Interval $live.interval -Range $live.range `
+                -LastDecided (Get-LastDecidedDay -State $State) -Attempts $Attempts
     foreach ($t in $Cfg.watchlist) {
         try {
-            $bars = Get-HourlyBars -Ticker $t -Interval $live.interval -Range $live.range
+            if ($watch.Missing.ContainsKey($t)) { continue }
+            $bars = $watch.Series[$t]
             if (-not $bars -or $bars.Count -lt ([int]$live.rsi_period + 2)) { continue }
             $r = Get-RsiLast -Closes $bars.close -Period ([int]$live.rsi_period)
             if ($null -ne $r) { $rsi[$t] = $r; $px[$t] = $bars[-1].close; $barId[$t] = Get-BarId -Bars $bars }
@@ -106,7 +110,7 @@ function Get-LiveMarket {
             Write-Warning "live: $t failed - $($_.Exception.Message)"
         }
     }
-    return @{ Rsi = $rsi; Px = $px; BarId = $barId }
+    return @{ Rsi = $rsi; Px = $px; BarId = $barId; Watch = $watch }
 }
 
 function Write-LiveSnapshot {
@@ -114,13 +118,23 @@ function Write-LiveSnapshot {
     param($Cfg, $State, [hashtable]$Rsi, [hashtable]$Px)
     $buy = [double]$Cfg.live.rsi_buy_below; $sell = [double]$Cfg.live.rsi_exit_above
     $rows = @(foreach ($t in $Cfg.watchlist) {
-        if (-not $Px.ContainsKey($t)) { continue }
+        if (-not $Px.ContainsKey($t)) { Get-PreviousRow -Ticker $t; continue }
         $zone = if ($Rsi[$t] -lt $buy) { "BUY ZONE" } elseif ($Rsi[$t] -gt $sell) { "SELL ZONE" } else { "NONE" }
         [pscustomobject]@{ ticker = $t; strategy = "rsi_revert"; price = [math]::Round($Px[$t], 4)
             rsi = [math]::Round($Rsi[$t], 2); ema9 = $null; ema21 = $null
             trend = $State.ticker_state.$t; signal = $zone; early_warning = "NONE" }
     })
     Write-Snapshot -Tickers $rows -State $State -Cfg $Cfg -Live
+}
+
+function Send-PreCloseDataNotice {
+    # Prices incomplete before the close: no BUY/SELL alert (it could be false),
+    # one honest message instead.
+    param($Cfg, [string]$TodayId, [string]$Reason)
+    Write-Warning "preclose: no alert today - $Reason."
+    Add-OutboxEvent -Id "PRECLOSE-DATA:$TodayId" -Title "No BUY or SELL check today" `
+        -Message "I could not check before the close: $Reason. A signal on incomplete prices could be false, so none was sent. The decision after the close waits for complete prices." | Out-Null
+    if (Publish-DataCommit "Pre-close: prices incomplete $TodayId") { Invoke-OutboxDrain -Cfg $Cfg }
 }
 
 function Invoke-PreClosePreview {
@@ -136,7 +150,11 @@ function Invoke-PreClosePreview {
     $closeUtc = Get-SessionCloseUtc -SessionDate $nyDate -TimeZoneId $tzId -CloseLocal $closeLoc
     $closeRiyadh = Get-RiyadhClock -Utc $closeUtc
 
-    $m = Get-LiveMarket -Cfg $Cfg
+    $m = Get-LiveMarket -Cfg $Cfg -State $State -Attempts 4
+    if ($m.Watch.Waiting -and (-not $m.Watch.Newest -or $m.Watch.Newest -eq $todayId)) {
+        Send-PreCloseDataNotice -Cfg $Cfg -TodayId $todayId -Reason $m.Watch.Reason
+        return
+    }
     # Today's bar must exist and still be forming. No bar for today means a
     # market holiday: say nothing.
     $rsi = @{}; $px = @{}

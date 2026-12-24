@@ -69,7 +69,10 @@ $tradeList = @($todayTrades | ForEach-Object {
     if ($_.action -eq "SELL") { "sold $($_.ticker) @ `$$([math]::Round([double]$_.price,2)) (P/L `$$([math]::Round([double]$_.pl_usd,2)))" }
     else { "bought $($_.ticker) @ `$$([math]::Round([double]$_.price,2))" }
 })
-$practice = "PRACTICE: " + $(if ($tradeList.Count) { $tradeList -join ", " } else { "no trades" }) +
+# Not decided yet because prices are incomplete? Say so, instead of "no trades".
+$waiting  = $state.data_wait -and $state.data_wait.session -eq $session
+$practice = "PRACTICE: " + $(if ($waiting) { "NO DECISION YET, $($state.data_wait.reason). It will try again automatically" }
+                             elseif ($tradeList.Count) { $tradeList -join ", " } else { "no trades" }) +
             " | balance SAR $balanceSar | holding: $openPos"
 
 # The owner's real account, valued at the latest close in the dashboard snapshot.
