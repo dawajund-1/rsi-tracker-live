@@ -20,10 +20,11 @@ $RealStatePath  = Join-Path $DataDir "real_state.json"
 $RealTradesPath = Join-Path $DataDir "real_trades.csv"
 
 function Test-RealTestMode {
-    # real_account.mode = "test": nothing real yet. Alerts follow the practice
-    # account, are labelled TEST MODE and ask for no reply; no pending alerts.
+    # real_account.mode = "retired" (since 24 Dec 2026, see RETIRED.md) or "test":
+    # no real money. Alerts follow the practice account, are labelled PRACTICE and
+    # ask for no reply; no pending alerts.
     param($Cfg)
-    return ($Cfg.real_account -and "$($Cfg.real_account.mode)" -eq "test")
+    return ($Cfg.real_account -and "$($Cfg.real_account.mode)" -in "test", "retired")
 }
 
 function Get-PracticeAsAccount {

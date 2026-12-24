@@ -71,7 +71,7 @@ function Get-RealAlertText {
     param([string]$Action, [string]$Ticker, [double]$Price, [double]$Rsi, $Real, $Cfg, [string]$When,
           [double]$Cash = -1, [switch]$TestMode)
     $who  = if ($TestMode) { "the practice account's" } else { "your" }
-    $tail = if ($TestMode) { " TEST MODE - practice money only, no reply needed." }
+    $tail = if ($TestMode) { " PRACTICE ONLY, not for real money. No reply needed." }
     $sarRate = [double]$Cfg.sar_per_usd
     if ($Action -eq "SELL") {
         $pos = $Real.position
@@ -178,7 +178,7 @@ function Invoke-PreClosePreview {
     foreach ($a in @(@("SELL", $d.Sell), @("BUY", $d.Buy))) {
         $act, $t = $a
         if (-not $t) { continue }
-        $title = if ($test) { "TEST $act signal: $t" } else { "$act signal: $t" }
+        $title = if ($test) { "PRACTICE $act signal: $t" } else { "$act signal: $t" }
         Add-OutboxEvent -Id "PRECLOSE:${act}:${t}:${todayId}" -Title $title `
             -Message (Get-RealAlertText -Action $act -Ticker $t -Price $px[$t] -Rsi $rsi[$t] -Real $real -Cfg $Cfg -When $when -Cash $cashAfter -TestMode:$test) | Out-Null
         if (-not $test) { Add-RealPending -State $real -Action $act -Ticker $t -Price $px[$t] -BarId $todayId }

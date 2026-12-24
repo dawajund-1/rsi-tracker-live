@@ -64,6 +64,11 @@ Append-Csv -Path (Join-Path $DataDir "daily_summary.csv") -Row ([pscustomobject]
 # schemes from colliding on the changeover day.
 $sessionLabel = ([datetime]$session).ToString("ddd d MMM", [Globalization.CultureInfo]::InvariantCulture)
 
+# Worth now, not only closed trades. While prices are incomplete it uses the last good one.
+$prices = Get-SnapshotPrices
+$true_  = Get-TrueValue -State $state -Cfg $cfg -Prices $prices
+$stale  = if ($state.data_wait -and $state.open_position) { " at the last known price" } else { "" }
+
 # Practice account (1,000 SAR, trades by itself).
 $tradeList = @($todayTrades | ForEach-Object {
     if ($_.action -eq "SELL") { "sold $($_.ticker) @ `$$([math]::Round([double]$_.price,2)) (P/L `$$([math]::Round([double]$_.pl_usd,2)))" }
@@ -71,27 +76,22 @@ $tradeList = @($todayTrades | ForEach-Object {
 })
 # Not decided yet because prices are incomplete? Say so, instead of "no trades".
 $waiting  = $state.data_wait -and $state.data_wait.session -eq $session
-$practice = "PRACTICE: " + $(if ($waiting) { "NO DECISION YET, $($state.data_wait.reason). It will try again automatically" }
+$practice = "$($true_.Text)$stale | " + $(if ($waiting) { "NO DECISION YET, $($state.data_wait.reason). It will try again automatically" }
                              elseif ($tradeList.Count) { $tradeList -join ", " } else { "no trades" }) +
-            " | balance SAR $balanceSar | holding: $openPos"
+            " | $($true_.Holding) | closed trades only: SAR $balanceSar"
 
 # The owner's real account, valued at the latest close in the dashboard snapshot.
 $real = Read-RealState -Cfg $cfg
-$prices = @{}
-$snapPath = Join-Path $DataDir "latest_snapshot.json"
-if (Test-Path $snapPath) {
-    foreach ($tk in @((Get-Content $snapPath -Raw | ConvertFrom-Json).tickers)) { if ($tk.price) { $prices[$tk.ticker] = [double]$tk.price } }
-}
 $rv   = Get-RealValueUsd -State $real -Prices $prices
 $rSar = [math]::Round($rv * [double]$cfg.sar_per_usd, 2)
 $rChg = [math]::Round($rSar - [double]$real.start_sar, 2)
 $rHold = if ($real.position) { "$($real.position.ticker) $($real.position.shares) sh @ `$$($real.position.entry_price)" } else { "all cash" }
 $rPend = @($real.pending).Count
-$realLine = if (Test-RealTestMode -Cfg $cfg) { "TEST MODE (no real money yet)" } else { "YOUR ACCOUNT: SAR $rSar ($(if ($rChg -ge 0) { '+' })$rChg since start) | $rHold" +
+$realLine = if (Test-RealTestMode -Cfg $cfg) { "PRACTICE ONLY" } else { "YOUR ACCOUNT: SAR $rSar ($(if ($rChg -ge 0) { '+' })$rChg since start) | $rHold" +
             $(if ($rPend) { " | $rPend alert(s) waiting for your reply" } else { "" }) }
 
 Add-OutboxEvent -Id $summaryId -Title "Daily summary - $sessionLabel session" `
-    -Message "$realLine || $practice" | Out-Null
+    -Message "$realLine | $practice" | Out-Null
 
 if (Publish-DataCommit "Daily summary $session") { Invoke-OutboxDrain -Cfg $cfg }
 else { Write-Warning "Data commit did not land; leaving the summary undelivered on purpose." }

@@ -1,5 +1,8 @@
 # RSI Live Tracker (copy)
 
+> **Status: practice only. Retired from real money on 24 December 2026.** The reasons are in
+> [RETIRED.md](RETIRED.md). The parts below about "your real account" and replies are switched off.
+
 A copy of [`intraday-sar-tracker`](https://github.com/dawajund-1/intraday-sar-tracker)
 for the owner's own trading. **The original is not touched by anything in this repo.**
 
