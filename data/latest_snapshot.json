@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T05:06:52Z",
+  "generated_at_utc": "2026-12-24T05:26:50Z",
   "prices_live": false,
   "tickers": [
     {
@@ -123,7 +123,7 @@
       "AMD"
     ],
     "purification_pct": 0.1,
-    "real_mode": "test"
+    "real_mode": "retired"
   },
   "integrity": {
     "pl_provisional": false,
