@@ -735,5 +735,16 @@
     "claimed_utc": "2026-12-30T23:44:59Z",
     "sent_utc": "2026-12-30T23:45:01Z",
     "last_error": null
+  },
+  {
+    "id": "SUMMARY-SESSION:2026-12-31",
+    "title": "Daily summary - Thu 31 Dec session",
+    "message": "PRACTICE ONLY | TRUE VALUE SAR 956.69 (started with 1,000) | no trades | holding AMD, -1.9% since bought | closed trades only: SAR 975.71",
+    "status": "pending",
+    "attempts": 0,
+    "created_utc": "2026-12-31T21:15:33Z",
+    "claimed_utc": null,
+    "sent_utc": null,
+    "last_error": null
   }
 ]
